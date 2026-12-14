@@ -1,1 +1,25 @@
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+  <rect width="1000" height="420" fill="#0f2a2e"/>
+  <text x="500" y="48" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#ffffff">Sam's Scoops: Three Priority Threats</text>
+  <text x="500" y="78" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#cfe8e4">Small business online safety case study</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="40" y="120" width="290" height="230" rx="18" fill="#ffffff"/>
+    <text x="185" y="165" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f2a2e">1. Phishing</text>
+    <text x="185" y="200" text-anchor="middle" font-size="15" fill="#334155">Fake supplier, bank, or</text>
+    <text x="185" y="224" text-anchor="middle" font-size="15" fill="#334155">social media message</text>
+    <text x="185" y="268" text-anchor="middle" font-size="15" font-weight="bold" fill="#b45309">Risk: account takeover</text>
+    <text x="185" y="312" text-anchor="middle" font-size="14" fill="#334155">Control: MFA + verification</text>
+    <rect x="355" y="120" width="290" height="230" rx="18" fill="#ffffff"/>
+    <text x="500" y="165" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f2a2e">2. Malware</text>
+    <text x="500" y="200" text-anchor="middle" font-size="15" fill="#334155">Harmful attachment, download,</text>
+    <text x="500" y="224" text-anchor="middle" font-size="15" fill="#334155">or ransomware</text>
+    <text x="500" y="268" text-anchor="middle" font-size="15" font-weight="bold" fill="#b91c1c">Risk: locked POS and files</text>
+    <text x="500" y="312" text-anchor="middle" font-size="14" fill="#334155">Control: updates + backups</text>
+    <rect x="670" y="120" width="290" height="230" rx="18" fill="#ffffff"/>
+    <text x="815" y="165" text-anchor="middle" font-size="22" font-weight="bold" fill="#0f2a2e">3. Wi-Fi Risk</text>
+    <text x="815" y="200" text-anchor="middle" font-size="15" fill="#334155">Default router password and</text>
+    <text x="815" y="224" text-anchor="middle" font-size="15" fill="#334155">shared customer network</text>
+    <text x="815" y="268" text-anchor="middle" font-size="15" font-weight="bold" fill="#7c3aed">Risk: network access</text>
+    <text x="815" y="312" text-anchor="middle" font-size="14" fill="#334155">Control: network segmentation</text>
+  </g>
+</svg>
