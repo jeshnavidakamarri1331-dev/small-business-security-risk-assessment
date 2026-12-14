@@ -1,4 +1,4 @@
-## Sam's Scoops: Small Business Cybersecurity Case Study
+### Sam's Scoops: Small Business Cybersecurity Case Study
 
 **Category:** Cybersecurity Fundamentals | Security Awareness | Risk Assessment | Small Business Security
 
