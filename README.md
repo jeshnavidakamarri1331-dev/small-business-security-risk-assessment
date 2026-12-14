@@ -64,14 +64,6 @@ An **asset** is anything valuable that the business needs to protect.
 | High | Malware and ransomware | Medium | High | POS downtime, locked files, recovery cost |
 | Medium | Unsecured Wi-Fi and router | Medium | Medium to High | Unauthorized network access, payment disruption |
 
-```mermaid
-flowchart LR
-    A[Fake message or weak setting] --> B[Click, password entry, or network access]
-    B --> C[Account, device, or network compromise]
-    C --> D[Data theft, fraud, ransomware, or downtime]
-    D --> E[Lost sales and loss of trust]
-```
-
 Stopping the first step is usually easier and cheaper than recovering after compromise.
 
 ### 6. Threat 1: Phishing and Account Takeover
