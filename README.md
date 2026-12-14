@@ -224,11 +224,11 @@ These habits reduce the chance of account takeover, ransomware, and unwanted net
 
 ### 13. References
 
-Guidance in this report is based on CISA small business resources, the NIST Cybersecurity Framework 2.0, MITRE ATT&CK, and UK NCSC small business guidance. See [references.md](references.md).
+Guidance in this report is based on CISA small business resources, the NIST Cybersecurity Framework 2.0, MITRE ATT&CK, and UK NCSC small business guidance. See [references.md](References.md).
 
 ### Author
 
 **Jeshnavi Sri Kavitha Dakamarri**  
 M.S. in Cybersecurity, University of North Texas  
-focused on SOC operations, threat detection, GRC and risk-based security awareness.
+Cybersecurity graduate focused on SOC operations, threat detection, GRC and risk-based security awareness.
 
