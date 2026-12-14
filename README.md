@@ -4,7 +4,7 @@
 
 **Focus areas:** Phishing, malware and ransomware, network security, account security, and practical security controls for a non-technical team.
 
-![Three priority threats for Sam's Scoops](images/threat-overview.svg)
+![Three priority threats for Sam's Scoops](docs/images/threat-overview.svg)
 
 ## Executive Summary
 
