@@ -230,4 +230,5 @@ Guidance in this report is based on CISA small business resources, the NIST Cybe
 
 **Jeshnavi Sri Kavitha Dakamarri**  
 M.S. in Cybersecurity, University of North Texas  
-Interested in SOC analysis, security operations, GRC, and practical security awareness.
+focused on SOC operations, threat detection, GRC and risk-based security awareness.
+
